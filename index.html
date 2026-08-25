@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Tạo trang web</title>
+</head>
+<style>
+    nav{
+        height: 50px;
+        background-color:lightpink;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+    nav a{
+        color:yellow;
+        text-decoration: none;
+        font-size: 18px;
+    }
+    nav a:hover{
+        background-color:deeppink;
+        padding-block: 12px;
+    }
+    
+    footer{
+        height: 55px;
+        background-color: bisque;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    footer p{
+        color:white;
+        font-size: 16px;
+        margin: auto;
+        background-color: blue;
+    }
+    main{
+        height: 220px;
+        text-align: center;
+        padding-top: 100px;
+        color: brown;
+    }
+    h1{
+        text-align: center;
+    }
+    div{
+        text-align: center;
+        width: fit-content;
+        margin: auto;
+    }
+    table{
+        margin: 10px auto;
+        border-radius: 5px;
+    }
+    .DN{
+        background-color:pink;
+    }
+    .DK{
+        background-color:pink;
+    }
+      .DK:hover{
+        background-color: plum;
+    } 
+    img{
+        width: auto;
+        height: 102px;
+    }
+
+   
+</style>
+<body>
+    <img src="hinhanh/logo.png" alt="Logo">
+
+    <header>
+        <h1>TRƯỜNG CAO ĐẲNG CỘNG ĐỒNG ĐỒNG THÁP</h1>
+    </header>
+
+    <nav>
+        <a href="webcon/tracuuHSSV.html" target="_blank">Tra cứu HSSV</a>
+        <a href="#">TKB lớp</a>
+        <a href="#">Liên hệ</a>
+    </nav>
+
+    <main>
+        <h1>TRƯỜNG CAO ĐẲNG CỘNG ĐỒNG ĐỒNG THÁP</h1>
+        <h3>Dữ liệu được tích hợp từ hệ thống quản lý đào tạo</h3>
+    </main>
+
+    <footer>
+        <p>Bản quyền thuộc TRƯỜNG CAO ĐẲNG CỘNG ĐỒNG ĐỒNG THÁP</p>
+    </footer>
+
+    <p>Khi click vào đăng nhập sẽ hiển thị form đăng nhập như sau:</p>
+    <div class="DN">
+        <table>
+            <tr>
+                <td><label for="HvT">User</label></td>
+                <td><input type="text" id="HvT" name="HovaTen"></td>
+            </tr>
+            <tr>
+                <td><label for="MK">Pass</label></td>
+                <td><input type="password" id="MK" name="Matkhau"></td>
+            </tr>
+            <tr>
+                <td><label for="TT">Nhớ thông tin đăng nhập</label></td>
+                <td><input type="checkbox" id="TT" name="ThongTin"></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="button" class="DK" value="ĐĂNG KÝ" onclick="alert('Bạn đã đăng ký thành công')">
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
